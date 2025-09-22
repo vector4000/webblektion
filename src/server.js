@@ -14,10 +14,6 @@ app.get('/', (req, res) => {
 app.use('/notes', notesRouter)
 
 app.listen(PORT, () => {
-    try {
-        console.log(`Running on http://localhost:${PORT}`)
-    } catch (error) {
-        res.status(500).json({ message: error.message })
-    }
+    
     
 })

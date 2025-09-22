@@ -1,9 +1,17 @@
 @apiURL = http://localhost:8080/notes
 
 GET {{apiURL}}
+Content-Type: application/json
 
+{"id":2}
 ###
 POST {{apiURL}}
 Content-Type: application/json
 
-{ "text": "hello!" }
+{ "text": "hello again"}
+
+###
+DELETE {{apiURL}}
+Content-Type: application/json
+
+{"id":2}
